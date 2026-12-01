@@ -53,6 +53,13 @@ Library schedules (weekly by weekday) and per-collection Radarr tags (`PMM,PMM-<
 - Poster URLs in `movies-best.yml` point at `Posters/` on this repo's `main` branch. `networks.yml` and `tv-networks.yml` use posters from `Drapersniper/Posters`.
 - Upstream: [Kometa](https://github.com/Kometa-Team/Kometa).
 
+## Development
+
+Run `pre-commit install` once per clone to install the commit and push hooks.
+
+- Commit hooks run the same lint, format, and validation checks as CI.
+- Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+
 ## Contributing
 
 Issues and pull requests welcome. See the [contributing guidelines](https://github.com/baker-scripts/.github/blob/main/CONTRIBUTING.md); [open an issue](https://github.com/baker-scripts/pmm-config/issues) to discuss larger changes.
