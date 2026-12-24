@@ -18,7 +18,7 @@ Kometa (formerly Plex Meta Manager) configuration files for automated Plex libra
 | `config-clean.yml` | main config | Libraries, Kometa defaults, and service settings with `<<SECRET_*>>` placeholders |
 | `movies-best.yml` | collections | Best-of movie collections |
 | `movies-collections.yml` | collections | Curated movie collections |
-| `movies-general.yml` | collections | General movie metadata |
+| `movies-general.yml` | collections | Director, studio, and genre collections |
 | `movies-holidays.yml` | collections | Holiday-themed collections |
 | `movies-mcu.yml` | collections | Marvel Cinematic Universe collections |
 | `movies-special.yml` | collections | Special and themed movie collections |
@@ -41,7 +41,7 @@ Edit `config-clean.yml` before use. Every `<<SECRET_*>>` value is a placeholder;
 | `plex` | `url` (default `http://plex:32400`) and `token` (`<<SECRET_PLEX>>`). Required. |
 | `tmdb`, `tautulli`, `notifiarr` | `apikey` placeholders; Tautulli URL is `http://tautulli:8181/tautulli` |
 | `radarr` | `url` (`http://radarr:7878/radarr`), `token`, `quality_profile: HD - Web`, `root_folder_path: /mnt/data/media/movies`, `tag: pmm` |
-| `radarr.sonarr` | Nested under `radarr` in the file. `url` (written as `http://sonarr:8989/# sonarr`; the `# sonarr` suffix is part of the value, so fix it), `token`, `quality_profile: HD - Low`, `root_folder_path: /mnt/data/media/tv`, `tag: pmm` |
+| `sonarr` | `url` (`http://sonarr:8989/sonarr`), `token`, `quality_profile: HD - Low`, `root_folder_path: /mnt/data/media/tv`, `tag: pmm` |
 | `trakt` | `client_id` and `client_secret` placeholders; the stored `authorization` tokens are `[REMOVED]` |
 | `settings.asset_directory` | `/config/assets` |
 

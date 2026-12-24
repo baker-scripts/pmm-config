@@ -6,7 +6,7 @@ Kometa (formerly Plex Meta Manager) configuration files for automated Plex libra
 - `config-clean.yml` — Main Kometa config
 - `movies-*.yml` — Movie collection configs (best-of, holidays, MCU, etc.)
 - `tv*.yml` — TV show collection and metadata configs
-- `networks.yml` — Network-based collections
+- `networks.yml` — Network poster metadata
 - `video-overlays.yml` — Video overlay definitions
 - `Overlays/` — Custom overlay images
 - `Posters/` — Custom collection posters
